@@ -1,0 +1,10 @@
+numpy
+pandas
+ollama
+sentence-transformers
+PyPDF2
+openpyxl
+flask
+flask_cors
+waitress
+bs4

@@ -1,0 +1,1 @@
+from .image_annotation import (get_image_annotation)

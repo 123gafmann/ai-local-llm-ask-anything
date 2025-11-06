@@ -1,0 +1,19 @@
+.search-result-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 24px 0;
+    max-width: 600px;
+    margin: auto;
+}
+
+.search-result-text {
+    font-family: 'Segoe UI', 'SegoeUI', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1.25rem;
+    color: #262626;
+    font-weight: 460;
+    background: #f8fafc;
+    padding: 16px 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}

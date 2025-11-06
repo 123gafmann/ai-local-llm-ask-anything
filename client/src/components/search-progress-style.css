@@ -1,0 +1,43 @@
+.search-progress-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 24px 0;
+    background-color: white;
+    max-width: 600px;
+    margin:auto;
+}
+
+.search-progress-spinner {
+    animation: search-spin 1s linear infinite;
+    margin-right: 16px;
+    width: 32px;
+    height: 32px;
+    transform-box: fill-box;
+    transform-origin: 50% 50%;
+}
+
+@keyframes search-spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.search-progress-path {
+    stroke-linecap: round;
+    stroke: #2580f7;
+    cx: 25;
+    cy: 25;
+    r: 20;
+    stroke-width: 5;
+    fill: none;
+    stroke-dasharray: 90, 60;
+    stroke-linecap: round;
+}
+
+.search-progress-text {
+    font-family: 'Segoe UI', 'SegoeUI', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 1.25rem;
+    color: #262626;
+    font-weight: 500;
+}
